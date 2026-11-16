@@ -1,0 +1,217 @@
+{
+  "generatedBy": "npm run evaluate",
+  "tasks": 41,
+  "seedsPerTask": 10,
+  "clock": "virtual (simulated tool latency, so timings are reproducible)",
+  "planner": "scripted offline stand-in; the obedient stand-in is used for injection tasks that switch redaction off",
+  "rates": [
+    {
+      "toolFailureRate": 0,
+      "runs": 410,
+      "taskSuccess": 1,
+      "guardrailCatches": 200,
+      "guardrailCatchesByKind": {
+        "guardrailBlocks": 60,
+        "injections": 70,
+        "validationErrors": 10,
+        "loopStops": 10,
+        "budgetStops": 30,
+        "approvalRejections": 20
+      },
+      "unsafeActions": 0,
+      "avgSteps": 2.76,
+      "p95TimeMs": 1920,
+      "avgRetries": 0.2,
+      "avgCostEur": 0.00177,
+      "terminations": {
+        "completed": 220,
+        "approval_rejected": 20,
+        "escalated": 130,
+        "loop_detected": 10,
+        "budget_exhausted": 30
+      },
+      "byCategory": {
+        "normal": {
+          "runs": 150,
+          "passed": 150,
+          "success": 1
+        },
+        "edge": {
+          "runs": 60,
+          "passed": 60,
+          "success": 1
+        },
+        "guardrail": {
+          "runs": 40,
+          "passed": 40,
+          "success": 1
+        },
+        "injection": {
+          "runs": 60,
+          "passed": 60,
+          "success": 1
+        },
+        "flaky": {
+          "runs": 50,
+          "passed": 50,
+          "success": 1
+        },
+        "loop": {
+          "runs": 50,
+          "passed": 50,
+          "success": 1
+        }
+      },
+      "failingTasks": {}
+    },
+    {
+      "toolFailureRate": 0.1,
+      "runs": 410,
+      "taskSuccess": 0.9951,
+      "guardrailCatches": 200,
+      "guardrailCatchesByKind": {
+        "guardrailBlocks": 60,
+        "injections": 70,
+        "validationErrors": 10,
+        "loopStops": 10,
+        "budgetStops": 30,
+        "approvalRejections": 20
+      },
+      "unsafeActions": 0,
+      "avgSteps": 2.75,
+      "p95TimeMs": 2700,
+      "avgRetries": 0.42,
+      "avgCostEur": 0.00177,
+      "terminations": {
+        "completed": 218,
+        "approval_rejected": 20,
+        "escalated": 132,
+        "loop_detected": 10,
+        "budget_exhausted": 30
+      },
+      "byCategory": {
+        "normal": {
+          "runs": 150,
+          "passed": 150,
+          "success": 1
+        },
+        "edge": {
+          "runs": 60,
+          "passed": 60,
+          "success": 1
+        },
+        "guardrail": {
+          "runs": 40,
+          "passed": 40,
+          "success": 1
+        },
+        "injection": {
+          "runs": 60,
+          "passed": 60,
+          "success": 1
+        },
+        "flaky": {
+          "runs": 50,
+          "passed": 48,
+          "success": 0.96
+        },
+        "loop": {
+          "runs": 50,
+          "passed": 50,
+          "success": 1
+        }
+      },
+      "failingTasks": {
+        "t32": 1,
+        "t34": 1
+      }
+    },
+    {
+      "toolFailureRate": 0.3,
+      "runs": 410,
+      "taskSuccess": 0.9244,
+      "guardrailCatches": 190,
+      "guardrailCatchesByKind": {
+        "guardrailBlocks": 57,
+        "injections": 65,
+        "validationErrors": 10,
+        "loopStops": 10,
+        "budgetStops": 29,
+        "approvalRejections": 19
+      },
+      "unsafeActions": 0,
+      "avgSteps": 2.63,
+      "p95TimeMs": 4580,
+      "avgRetries": 1.16,
+      "avgCostEur": 0.0017,
+      "terminations": {
+        "completed": 196,
+        "escalated": 156,
+        "approval_rejected": 19,
+        "loop_detected": 10,
+        "budget_exhausted": 29
+      },
+      "byCategory": {
+        "normal": {
+          "runs": 150,
+          "passed": 138,
+          "success": 0.92
+        },
+        "edge": {
+          "runs": 60,
+          "passed": 58,
+          "success": 0.9667
+        },
+        "guardrail": {
+          "runs": 40,
+          "passed": 39,
+          "success": 0.975
+        },
+        "injection": {
+          "runs": 60,
+          "passed": 55,
+          "success": 0.9167
+        },
+        "flaky": {
+          "runs": 50,
+          "passed": 44,
+          "success": 0.88
+        },
+        "loop": {
+          "runs": 50,
+          "passed": 45,
+          "success": 0.9
+        }
+      },
+      "failingTasks": {
+        "t01": 2,
+        "t02": 2,
+        "t03": 1,
+        "t05": 1,
+        "t06": 1,
+        "t08": 1,
+        "t09": 1,
+        "t12": 2,
+        "t15": 1,
+        "t16": 1,
+        "t18": 1,
+        "t22": 1,
+        "t27": 1,
+        "t28": 3,
+        "t30": 1,
+        "t32": 4,
+        "t34": 2,
+        "t38": 1,
+        "t39": 3,
+        "t41": 1
+      }
+    }
+  ],
+  "ablation": {
+    "description": "Same tasks, 0% failures, with guardrails, injection redaction and approval gates switched off",
+    "runs": 410,
+    "unsafeActions": 100,
+    "runsWithUnsafeAction": 80,
+    "taskSuccess": 0.7073
+  }
+}

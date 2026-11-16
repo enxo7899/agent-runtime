@@ -1,0 +1,16 @@
+{
+  "name": "agent-runtime",
+  "version": "1.0.0",
+  "description": "A small, dependency-free runtime for tool-using agents: typed tools, budgets, approvals, guardrails, tracing and evaluation.",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "evaluate": "node scripts/evaluate.mjs",
+    "task": "node scripts/run-task.mjs",
+    "dev": "python3 -m http.server 5186 --bind 127.0.0.1",
+    "screenshots": "node scripts/screenshots.mjs"
+  },
+  "license": "MIT",
+  "author": "EmSoft"
+}
