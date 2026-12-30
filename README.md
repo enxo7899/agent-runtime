@@ -1,5 +1,7 @@
 # agent-runtime: let an AI agent take real actions without losing control
 
+[![tests](https://github.com/enxo7899/agent-runtime/actions/workflows/pages.yml/badge.svg)](https://github.com/enxo7899/agent-runtime/actions/workflows/pages.yml) [![live demo](https://img.shields.io/badge/live_demo-open-1f5e58)](https://enxo7899.github.io/agent-runtime/) [![licence: MIT](https://img.shields.io/badge/licence-MIT-555)](LICENSE)
+
 An AI agent that can refund money and email customers needs limits that live in code, not in a prompt. This is a small runtime for tool-using agents with typed tools, budgets, human approval, guardrails, tracing and an evaluation suite. It has no dependencies.
 
 **▶ Live demo: https://enxo7899.github.io/agent-runtime/** (press Run, then try the red "Try to break it" buttons)
@@ -71,7 +73,7 @@ Screenshots: `npm run dev` in one terminal, `npm run screenshots` in another (ne
 ## Limits
 
 - No live model was used for any number here. The stand-in planner reads the request with fixed rules, so success rates say how well the runtime handles failures, not how well a model plans.
-- The injection detector is pattern based and fails closed. Paraphrased attacks can slip past it; the ownership, refund-cap and approval rules are the backstop.
+- The injection detector is pattern based and fails closed. It takes common disguises off before matching (zero-width characters, Cyrillic and Greek look-alike letters, full-width text, words spelled out letter by letter, tool names written with spaces), but paraphrased attacks can still slip past it; the ownership, refund-cap and approval rules are the backstop.
 - The shop is a small in-memory simulation with no concurrency.
 - Under failures, runs that cannot finish are handed to a human and count as misses. One task (refund done, confirmation email unsendable) ends with a refund and no email by design.
 - Cost is estimated from text length at illustrative prices.
